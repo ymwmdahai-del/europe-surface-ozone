@@ -1,0 +1,14 @@
+beautifulsoup4
+cdsapi
+earthaccess
+gcsfs
+netCDF4
+numpy
+pandas
+planetary-computer
+pystac-client
+requests
+scipy
+tqdm
+xarray
+zarr>=3
